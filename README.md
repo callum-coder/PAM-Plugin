@@ -26,16 +26,24 @@ Three skills teach the assistant PAM's workflows: reading your portfolio, loggin
 
 The plugin connects one MCP server, `https://app.propertyaimanager.com/mcp`. Every tool works only on the signed-in landlord's own PAM account. In plain words:
 
-- **Read** (no confirmation needed): your properties, rent position and recent payments, tenants, compliance certificates, maintenance jobs, open tenant onboardings, PRS register readiness, a 24-hour link to a document on file, and a local contractor search.
-- **Record in PAM**: log a maintenance job, record a renewed certificate (this replaces the expiry PAM tracks for that certificate), record an expense you have already paid, and add or correct the details of a tenant onboarding (this overwrites the earlier details).
-- **Send messages or place calls to other people, only after you say yes in the conversation**:
-  - have PAM find and ring contractors about a job, or try the next contractor. **PAM's calls are made by an AI voice assistant, and every call opens by saying it is an AI calling on the landlord's behalf.**
+- **Read** (no confirmation needed): your properties, rent position and recent payments, tenants, compliance certificates, maintenance jobs, open tenant onboardings, PRS register readiness, a 24-hour link to a document on file, and a contractor search (your preferred contractors first, then public business listings near the property; it contacts nobody).
+- **Record in PAM** (nothing is sent to anyone): log a maintenance job, record a renewed certificate (this replaces the expiry PAM tracks for that certificate), record an expense you have already paid, open a tenant onboarding and add or correct its details (this overwrites the earlier details), mark a job as one you are handling yourself, pause PAM's outreach on a job, and record that keys were handed over.
+- **Asks for your yes first, and refuses to run without it.** These steps start contact with other people or cannot be undone:
+  - have PAM find and ring contractors about a job. **PAM's calls are made by an AI voice assistant, and every call opens by saying it is an AI calling on the landlord's behalf.**
   - approve a contractor's quote, which books the visit and tells the tenant and the contractor;
-  - approve tenancy terms, which creates the pending tenancy and texts or emails the applicants their invitation; approve or decline applicants; ask for a guarantor; re-send what an onboarding is waiting for; record first rent, deposit protection and handover, which send the tenant their welcome pack and prescribed information.
-- **Close or cancel**: cancel a maintenance job, pause PAM's outreach on a job, decline applicants, or withdraw a tenant onboarding. Nothing is permanently deleted; the records stay in your PAM account.
+  - approve tenancy terms, which creates the pending tenancy and texts or emails the applicants their invitation;
+  - approve the applicants after referencing, which can send them the tenancy agreement to sign, or decline them, which closes the onboarding;
+  - withdraw a tenant onboarding, which ends the pending tenancy.
+- **Acts as soon as you ask for it, with no separate confirmation step, and can also contact other people.** These are follow-up steps on a job or onboarding that is already under way:
+  - try the next contractor on a job's shortlist, or resume outreach you paused: PAM's AI voice assistant rings contractors;
+  - cancel a job: PAM stops its outreach and tells the tenant and any contractor already booked;
+  - reopen the tenancy terms, ask for a guarantor, nudge a stalled onboarding or re-run its checks: depending on the stage, PAM may message the applicants, for example to re-send an invitation or send the agreement for signature;
+  - record first rent and deposit received, or record the deposit as protected: PAM sends the tenant their welcome pack and the prescribed information about the deposit.
+
+Nothing is permanently deleted by any tool; cancelled jobs and closed onboardings stay in your PAM account.
 
 What the tools cannot do: they **do not move money, take payments or accept bank or card details** (approving a quote books a visit; you pay the contractor's invoice yourself in PAM), they **do not ask for passwords or one-time codes**, they **do not browse other websites**, and they **do not change who has access** to your account. A read-only connection, chosen when you connect, switches off everything except the Read group.
 
 ## Data
 
-The connector sends your questions and the details you give (property references, amounts, dates, applicant names and mobiles) to your own PAM account at app.propertyaimanager.com, and returns what PAM holds about your properties. Nothing is stored by the plugin itself. You can disconnect at any time from PAM → Settings → Integrations → Claude & ChatGPT. Privacy policy: https://www.propertyaimanager.com/privacy
+The connector sends the details you give (property references, amounts, dates, applicant names, mobiles and emails) to your own PAM account at app.propertyaimanager.com, and returns what PAM holds about your properties. When you ask PAM to contact someone, PAM passes the relevant details on to that person: the job description and property address to contractors it rings, and messages by text, WhatsApp or email to the applicants and tenants named in the onboarding. The contractor search sends the trade and the property's area to a public business directory. The plugin itself stores nothing. You can disconnect at any time from PAM → Settings → Integrations → Claude & ChatGPT. Privacy policy: https://www.propertyaimanager.com/privacy

@@ -1,8 +1,8 @@
 {
   "name": "pam-property-ai-manager",
   "displayName": "PAM — Property AI Manager",
-  "version": "1.0.4",
-  "description": "Run your UK rental portfolio from a conversation through your PAM account: read rent, certificates, repairs and tenants; record jobs, certificates and expenses; and, only after you say yes, have PAM's AI voice assistant ring contractors or message tenancy applicants. Moves no money.",
+  "version": "1.0.5",
+  "description": "Run your UK rental portfolio from a conversation through your PAM account: read rent, certificates, repairs and tenants; record jobs, certificates and expenses; and have PAM's AI voice assistant ring contractors or message tenancy applicants. PAM asks for your yes before it starts contractor calls, books a quoted visit, or approves, declines or withdraws a tenancy application; follow-up steps you ask for act straight away. Moves no money.",
   "author": {
     "name": "Let Safe Limited (PAM — Property AI Manager)",
     "url": "https://www.propertyaimanager.com"

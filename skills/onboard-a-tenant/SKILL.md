@@ -10,9 +10,11 @@ Use the `pam` connector's tools. One onboarding per property; `list_onboarding_c
 3. **Gate A — approve terms**: when the result says `ready_for_approval`, read the summary back and ask for a clear yes. Only then call `approve_onboarding_terms` with `confirmed: true`. PAM creates the pending tenancy and texts the applicants their application link.
 4. **Referencing**: after the checks, relay the landlord's decision with `approve_onboarding_applicant`, `flag_onboarding_needs_guarantor` or `decline_onboarding_applicant` (approve and decline need a yes, then `confirmed: true`).
 5. **Money and deposit**: `record_onboarding_money_received` when the first rent and deposit arrive (starts the 30-day deposit clock); add the scheme, custodial/insured and reference with `update_onboarding`, then `record_onboarding_deposit_protected`.
-6. **Handover**: `record_onboarding_handover_done` once keys are handed over. PAM makes the tenancy live and welcomes the tenant.
+6. **Handover**: `record_onboarding_handover_done` once keys are handed over. PAM makes the tenancy live.
 
 `withdraw_onboarding` stops an onboarding (needs a yes); `change_onboarding_terms` reopens the terms; `resume_onboarding` continues a parked one; `recheck_onboarding` re-runs the compliance gate after certificates are renewed.
+
+Only the steps marked above ask for a yes with `confirmed: true`. The other steps act as soon as they are called, and several of them make PAM message the applicants or the tenant (the welcome pack, the prescribed information about the deposit, the agreement for signature). Call them only when the landlord has asked for that step, and say afterwards what PAM sent and to whom.
 
 Keep replies short: what PAM recorded, and the next thing it needs.
 
