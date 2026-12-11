@@ -15,3 +15,5 @@ Use the `pam` connector's tools. One onboarding per property; `list_onboarding_c
 `withdraw_onboarding` stops an onboarding (needs a yes); `change_onboarding_terms` reopens the terms; `resume_onboarding` continues a parked one; `recheck_onboarding` re-runs the compliance gate after certificates are renewed.
 
 Keep replies short: what PAM recorded, and the next thing it needs.
+
+The bank account the rent is paid to is never taken through this connector: if PAM says it is still needed for the agreement, ask the landlord to give it to PAM directly on WhatsApp.

@@ -1,10 +1,10 @@
 {
   "name": "pam-property-ai-manager",
-  "displayName": "PAM \u2014 Property AI Manager",
-  "version": "1.0.1",
-  "description": "Run your UK rental portfolio from a conversation: rent, certificates, repairs, expenses, the PRS landlord register and tenant onboarding, through your PAM account.",
+  "displayName": "PAM — Property AI Manager",
+  "version": "1.0.2",
+  "description": "Run your UK rental portfolio from a conversation through your PAM account: read rent, certificates, repairs and tenants; record jobs, certificates and expenses; and, only after you say yes, have PAM's AI voice assistant ring contractors or message tenancy applicants. Moves no money.",
   "author": {
-    "name": "Let Safe Limited (PAM \u2014 Property AI Manager)",
+    "name": "Let Safe Limited (PAM — Property AI Manager)",
     "url": "https://www.propertyaimanager.com"
   },
   "homepage": "https://www.propertyaimanager.com/connect-ai",
