@@ -1,6 +1,6 @@
 # PAM — Property AI Manager
 
-Run your UK rental portfolio from a conversation. PAM is the property operating system for UK landlords from Let Safe Limited; this plugin connects Claude or ChatGPT to your PAM account.
+Run your UK rental portfolio from a conversation. PAM is the property operating system for UK landlords from PAM Property AI Manager Inc, operated in the UK by Let Safe Limited; this plugin connects Claude or ChatGPT to your PAM account.
 
 ## Get it
 
