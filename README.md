@@ -2,13 +2,12 @@
 
 Run your UK rental portfolio from a conversation. PAM is the property operating system for UK landlords from Let Safe Limited; this plugin connects Claude or ChatGPT to your PAM account.
 
-## Install
+## Get it
 
-- **Claude** (web, desktop, mobile, Cowork): find PAM in the plugin directory, or add this repository as a marketplace under Customize → Plugins → Add → Add marketplace and install **pam-property-ai-manager**.
-- **Claude Code**: `claude plugin marketplace add callum-coder/PAM-Plugin` then `claude plugin install pam-property-ai-manager@pam`.
-- **ChatGPT**: find PAM in the plugin directory. The same skills are submitted there as a plugin with the MCP server at `https://app.propertyaimanager.com/mcp` (packaging notes: `docs/openai-package.md`).
+- **Claude** (web, desktop, mobile, Cowork, Claude Code): find PAM in the plugin directory and add it.
+- **ChatGPT**: find PAM in the plugin directory. The same skills are offered there, connected to the same PAM server.
 
-Full setup guide for every client, including read-only connections: https://www.propertyaimanager.com/connect-ai
+Full setup guide for every app, including read-only connections: https://www.propertyaimanager.com/connect-ai
 
 ## Use it
 
