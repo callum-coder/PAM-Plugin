@@ -6,7 +6,7 @@ Run your UK rental portfolio from a conversation. PAM is the property operating 
 
 - **Claude** (web, desktop, mobile, Cowork): find PAM in the plugin directory, or add this repository as a marketplace under Customize → Plugins → Add → Add marketplace and install **pam-property-ai-manager**.
 - **Claude Code**: `claude plugin marketplace add callum-coder/PAM-Plugin` then `claude plugin install pam-property-ai-manager@pam`.
-- **ChatGPT**: find PAM in the plugin directory. The same folder is submitted there as a plugin with the MCP server at `https://app.propertyaimanager.com/mcp`.
+- **ChatGPT**: find PAM in the plugin directory. The same skills are submitted there as a plugin with the MCP server at `https://app.propertyaimanager.com/mcp` (packaging notes: `docs/openai-package.md`).
 
 Full setup guide for every client, including read-only connections: https://www.propertyaimanager.com/connect-ai
 
